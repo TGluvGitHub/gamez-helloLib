@@ -1,0 +1,7 @@
+{EZPKGC-.}
+PKGName:helloLib
+PKGVer:1.0.0
+PKGAuthors:TutorialsByLuv,github
+PKGGithubShortened:TGluvGitHub/gamez-helloLib
+PKGMainDir:.
+PKGDescription:a small lib to say hello.
